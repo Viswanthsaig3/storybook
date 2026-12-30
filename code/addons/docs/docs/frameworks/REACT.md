@@ -6,9 +6,9 @@
 
 > migration guide: This page documents the method to configure storybook introduced recently in 5.3.0, consult the [migration guide](https://github.com/storybookjs/storybook/blob/next/MIGRATION.md) if you want to migrate to this format of configuring storybook.
 
-Storybook Docs transforms your Storybook stories into world-class component documentation. Storybook Docs for React supports [DocsPage](../docs/docspage.md) for auto-generated docs, and [MDX](../docs/mdx.md) for rich long-form docs.
+Storybook Docs transforms your Storybook stories into world-class component documentation. Storybook Docs for React supports [DocsPage](../docspage.md) for auto-generated docs, and [MDX](../mdx.md) for rich long-form docs.
 
-To learn more about Storybook Docs, read the [general documentation](../README.md). To learn the React specifics, read on!
+To learn more about Storybook Docs, read the [general documentation](../../README.md). To learn the React specifics, read on!
 
 - [Installation](#installation)
 - [DocsPage](#docspage)
@@ -37,11 +37,11 @@ export default {
 
 ## DocsPage
 
-When you [install docs](#installation) you should get basic [DocsPage](../docs/docspage.md) documentation automatically for all your stories, available in the `Docs` tab of the Storybook UI.
+When you [install docs](#installation) you should get basic [DocsPage](../docspage.md) documentation automatically for all your stories, available in the `Docs` tab of the Storybook UI.
 
 ## Props tables
 
-Storybook Docs automatically generates [Props tables](../docs/props-tables.md) for your components based on either `PropTypes` or `TypeScript` types. To show the props table for your component, be sure to fill in the `component` field in your story metadata:
+Storybook Docs automatically generates [Props tables](../props-tables.md) for your components based on either `PropTypes` or `TypeScript` types. To show the props table for your component, be sure to fill in the `component` field in your story metadata:
 
 ```ts
 import { Button } from './Button';
@@ -54,7 +54,7 @@ export default {
 
 ## MDX
 
-[MDX](../docs/mdx.md) is a convenient way to document your components in Markdown and embed documentation components, such as stories and props tables, inline.
+[MDX](../mdx.md) is a convenient way to document your components in Markdown and embed documentation components, such as stories and props tables, inline.
 
 Then update your `.storybook/main.js` to make sure you load MDX files:
 
@@ -133,6 +133,6 @@ Neither option is perfect, so here's everything you should know if you're thinki
 
 Want to learn more? Here are some more articles on Storybook Docs:
 
-- References: [DocsPage](../docs/docspage.md) / [MDX](../docs/mdx.md) / [FAQ](../docs/faq.md) / [Recipes](../docs/recipes.md) / [Theming](../docs/theming.md) / [Props](../docs/props-tables.md)
+- References: [DocsPage](../docspage.md) / [MDX](../mdx.md) / [FAQ](../faq.md) / [Recipes](../recipes.md) / [Theming](../theming.md) / [Props](../props-tables.md)
 - Announcements: [Vision](https://medium.com/storybookjs/storybook-docs-sneak-peak-5be78445094a) / [DocsPage](https://medium.com/storybookjs/storybook-docspage-e185bc3622bf) / [MDX](https://medium.com/storybookjs/rich-docs-with-storybook-mdx-61bc145ae7bc) / [Framework support](https://medium.com/storybookjs/storybook-docs-for-new-frameworks-b1f6090ee0ea)
 - Example: [Storybook Design System](https://github.com/storybookjs/design-system)

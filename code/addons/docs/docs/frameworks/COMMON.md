@@ -1,8 +1,8 @@
 <h1>Storybook Docs Common Setup</h1>
 
-Storybook Docs transforms your Storybook stories into world-class component documentation. Docs supports [all web frameworks that Storybook supports](../README.md#framework-support).
+Storybook Docs transforms your Storybook stories into world-class component documentation. Docs supports [all web frameworks that Storybook supports](../../README.md#framework-support).
 
-Popular frameworks like [React](../react/README.md)/[Vue 3](../vue3/README.md)/[Angular](../angular/README.md)/[Ember](../ember/README.md)/[Web components](../web-components/README.md) have their own framework-specific optimizations and setup guides. This README documents the "common" setup for other frameworks that don't have any docs-specific optimizations.
+Popular frameworks like [React](./REACT.md)/[Vue 3](./VUE3.md)/[Angular](./ANGULAR.md)/[Ember](./EMBER.md)/[Web components](./WEB_COMPONENTS.md) have their own framework-specific optimizations and setup guides. This README documents the "common" setup for other frameworks that don't have any docs-specific optimizations.
 
 - [Installation](#installation)
 - [DocsPage](#docspage)
@@ -28,11 +28,11 @@ export default {
 
 ## DocsPage
 
-When you [install docs](#installation) you should get basic [DocsPage](../docs/docspage.md) documentation automatically for all your stories, available in the `Docs` tab of the Storybook UI.
+When you [install docs](#installation) you should get basic [DocsPage](../docspage.md) documentation automatically for all your stories, available in the `Docs` tab of the Storybook UI.
 
 ## MDX
 
-[MDX](../docs/mdx.md) is a convenient way to document your components in Markdown and embed documentation components, such as stories and props tables, inline.
+[MDX](../mdx.md) is a convenient way to document your components in Markdown and embed documentation components, such as stories and props tables, inline.
 
 Docs has peer dependencies on `react`. If you want to write stories in MDX, you may need to add this dependency as well:
 
@@ -93,6 +93,6 @@ And for `MDX` you can modify it, especially if you work with some components usi
 
 Want to learn more? Here are some more articles on Storybook Docs:
 
-- References: [DocsPage](../docs/docspage.md) / [MDX](../docs/mdx.md) / [FAQ](../docs/faq.md) / [Recipes](../docs/recipes.md) / [Theming](../docs/theming.md) / [Props](../docs/props-tables.md)
+- References: [DocsPage](../docspage.md) / [MDX](../mdx.md) / [FAQ](../faq.md) / [Recipes](../recipes.md) / [Theming](../theming.md) / [Props](../props-tables.md)
 - Announcements: [Vision](https://medium.com/storybookjs/storybook-docs-sneak-peak-5be78445094a) / [DocsPage](https://medium.com/storybookjs/storybook-docspage-e185bc3622bf) / [MDX](https://medium.com/storybookjs/rich-docs-with-storybook-mdx-61bc145ae7bc) / [Framework support](https://medium.com/storybookjs/storybook-docs-for-new-frameworks-b1f6090ee0ea)
 - Example: [Storybook Design System](https://github.com/storybookjs/design-system)

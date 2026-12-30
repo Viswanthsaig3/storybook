@@ -112,12 +112,12 @@ export default {
 
 ### Be sure to check framework specific installation needs
 
-- [React](https://github.com/storybookjs/storybook/tree/next/code/addons/docs/react) (covered here)
-- [Vue 3](https://github.com/storybookjs/storybook/blob/next/code/addons/docs/vue3)
-- [Angular](https://github.com/storybookjs/storybook/tree/next/code/addons/docs/angular)
-- [Ember](https://github.com/storybookjs/storybook/tree/next/code/addons/docs/ember)
-- [Web Components](https://github.com/storybookjs/storybook/tree/next/code/addons/docs/web-components)
-- [Common setup (all other frameworks)](https://github.com/storybookjs/storybook/tree/next/code/addons/docs/common)
+- [React](https://github.com/storybookjs/storybook/blob/next/code/addons/docs/docs/frameworks/REACT.md) (covered here)
+- [Vue 3](https://github.com/storybookjs/storybook/blob/next/code/addons/docs/docs/frameworks/VUE3.md)
+- [Angular](https://github.com/storybookjs/storybook/blob/next/code/addons/docs/docs/frameworks/ANGULAR.md)
+- [Ember](https://github.com/storybookjs/storybook/blob/next/code/addons/docs/docs/frameworks/EMBER.md)
+- [Web Components](https://github.com/storybookjs/storybook/blob/next/code/addons/docs/docs/frameworks/WEB_COMPONENTS.md)
+- [Common setup (all other frameworks)](https://github.com/storybookjs/storybook/blob/next/code/addons/docs/docs/frameworks/COMMON.md)
 
 ## Preset options
 

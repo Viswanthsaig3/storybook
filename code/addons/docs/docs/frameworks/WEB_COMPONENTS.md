@@ -7,8 +7,8 @@
 
 ## Installation
 
-- Be sure to check the [installation section of the general addon-docs page](../README.md) before proceeding.
-- Be sure to have a [custom-elements.json](./#custom-elementsjson) file.
+- Be sure to check the [installation section of the general addon-docs page](../../README.md) before proceeding.
+- Be sure to have a [custom-elements.json](#props-tables) file.
 - Add to your `.storybook/preview.js`
 
   ```js
@@ -29,7 +29,7 @@
 
 ## Props tables
 
-In order to get [Props tables](..docs/../../docs/props-tables.md) documentation for web-components you will need to have a [custom-elements.json](https://github.com/webcomponents/custom-elements-json) file.
+In order to get [Props tables](../props-tables.md) documentation for web-components you will need to have a [custom-elements.json](https://github.com/webcomponents/custom-elements-json) file.
 
 You can hand write it or better generate it. Depending on the web components sugar you are choosing your mileage may vary.
 
@@ -108,7 +108,7 @@ The file looks something like this:
 }
 ```
 
-For a full example see the [web-components-kitchen-sink/custom-elements.json](../../../examples/web-components-kitchen-sink/custom-elements.json).
+For a full example see the [custom-elements.json used by the web components renderer stories](../../../../renderers/web-components/template/stories/custom-elements.json).
 
 ## Stories not inline
 
@@ -126,6 +126,6 @@ export const parameters = { docs: { story: { inline: false } } };
 
 Want to learn more? Here are some more articles on Storybook Docs:
 
-- References: [DocsPage](../docs/docspage.md) / [MDX](../docs/mdx.md) / [FAQ](../docs/faq.md) / [Recipes](../docs/recipes.md) / [Theming](../docs/theming.md) / [Props](../docs/props-tables.md)
+- References: [DocsPage](../docspage.md) / [MDX](../mdx.md) / [FAQ](../faq.md) / [Recipes](../recipes.md) / [Theming](../theming.md) / [Props](../props-tables.md)
 - Announcements: [Vision](https://medium.com/storybookjs/storybook-docs-sneak-peak-5be78445094a) / [DocsPage](https://medium.com/storybookjs/storybook-docspage-e185bc3622bf) / [MDX](https://medium.com/storybookjs/rich-docs-with-storybook-mdx-61bc145ae7bc) / [Framework support](https://medium.com/storybookjs/storybook-docs-for-new-frameworks-b1f6090ee0ea)
 - Example: [Storybook Design System](https://github.com/storybookjs/design-system)

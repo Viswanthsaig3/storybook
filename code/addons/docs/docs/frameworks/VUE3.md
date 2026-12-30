@@ -6,9 +6,9 @@
 
 > migration guide: This page documents the method to configure storybook introduced recently in 5.3.0, consult the [migration guide](https://github.com/storybookjs/storybook/blob/next/MIGRATION.md) if you want to migrate to this format of configuring storybook.
 
-Storybook Docs transforms your Storybook stories into world-class component documentation. Storybook Docs for Vue 3 supports [DocsPage](../docs/docspage.md) for auto-generated docs, and [MDX](../docs/mdx.md) for rich long-form docs.
+Storybook Docs transforms your Storybook stories into world-class component documentation. Storybook Docs for Vue 3 supports [DocsPage](../docspage.md) for auto-generated docs, and [MDX](../mdx.md) for rich long-form docs.
 
-To learn more about Storybook Docs, read the [general documentation](../README.md). To learn the Vue 3 specifics, read on!
+To learn more about Storybook Docs, read the [general documentation](../../README.md). To learn the Vue 3 specifics, read on!
 
 - [Installation](#installation)
 - [Preset options](#preset-options)
@@ -59,11 +59,11 @@ The `vueDocgenOptions` is an object for configuring `vue-docgen-api`. See [`vue-
 
 ## DocsPage
 
-When you [install docs](#installation) you should get basic [DocsPage](../docs/docspage.md) documentation automagically for all your stories, available in the `Docs` tab of the Storybook UI.
+When you [install docs](#installation) you should get basic [DocsPage](../docspage.md) documentation automagically for all your stories, available in the `Docs` tab of the Storybook UI.
 
 ## Props tables
 
-Getting [Props tables](../docs/props-tables.md) for your components requires a few more steps. Docs for Vue relies on [`vue-docgen-loader`](https://github.com/pocka/vue-docgen-loader). It supports `props`, `events`, and `slots` as first class prop types.
+Getting [Props tables](../props-tables.md) for your components requires a few more steps. Docs for Vue relies on [`vue-docgen-loader`](https://github.com/pocka/vue-docgen-loader). It supports `props`, `events`, and `slots` as first class prop types.
 
 Finally, be sure to fill in the `component` field in your story metadata:
 
@@ -78,7 +78,7 @@ export default {
 
 ## MDX
 
-[MDX](../docs/mdx.md) is a convenient way to document your components in Markdown and embed documentation components, such as stories and props tables, inline.
+[MDX](../mdx.md) is a convenient way to document your components in Markdown and embed documentation components, such as stories and props tables, inline.
 
 Docs has peer dependencies on `react`. If you want to write stories in MDX, you may need to add this dependency as well:
 
@@ -134,6 +134,6 @@ export const parameters = { docs: { story: { inline: false } } };
 
 Want to learn more? Here are some more articles on Storybook Docs:
 
-- References: [DocsPage](../docs/docspage.md) / [MDX](../docs/mdx.md) / [FAQ](../docs/faq.md) / [Recipes](../docs/recipes.md) / [Theming](../docs/theming.md) / [Props](../docs/props-tables.md)
+- References: [DocsPage](../docspage.md) / [MDX](../mdx.md) / [FAQ](../faq.md) / [Recipes](../recipes.md) / [Theming](../theming.md) / [Props](../props-tables.md)
 - Announcements: [Vision](https://medium.com/storybookjs/storybook-docs-sneak-peak-5be78445094a) / [DocsPage](https://medium.com/storybookjs/storybook-docspage-e185bc3622bf) / [MDX](https://medium.com/storybookjs/rich-docs-with-storybook-mdx-61bc145ae7bc) / [Framework support](https://medium.com/storybookjs/storybook-docs-for-new-frameworks-b1f6090ee0ea)
 - Example: [Storybook Design System](https://github.com/storybookjs/design-system)
